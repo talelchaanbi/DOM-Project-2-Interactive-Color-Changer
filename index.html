@@ -1,17 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
+    <!--
+      Définition du viewport pour un rendu responsive sur mobile
+    -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Color Changer</title>
+    <!--
+      Lien vers la feuille de styles (CSS)
+    -->
     <link rel="stylesheet" href="styles.css" />
+    <!--
+      Script JavaScript chargé en "defer" pour attendre l'analyse du HTML
+    -->
     <script defer src="script.js"></script>
   </head>
   <body>
+    <!--
+      Conteneur principal : centre le contenu sur la page
+    -->
     <div class="container">
+      <!-- Titre de la page -->
       <h1>Color Changer</h1>
-      <div id="color-box" aria-label="Color box"></div>
-      <button id="change-color-btn" type="button">Change Color</button>
+
+      <!--
+        Boîte dont la couleur de fond changera dynamiquement
+        - id="color-box" : utilisé pour cibler l'élément en JS/CSS
+        - aria-label : aide à l’accessibilité
+      -->
+      <div id="color-box" aria-label="Boîte de couleur"></div>
+
+      <!--
+        Bouton pour déclencher le changement de couleur
+        - id="change-color-btn" : utilisé pour écouter l'événement "click"
+      -->
+      <button id="change-color-btn" type="button">Changer la couleur</button>
     </div>
   </body>
 </html>
